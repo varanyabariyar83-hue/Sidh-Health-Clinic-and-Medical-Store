@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sidh Health Care Clinic & Medical Store — Open 24 Hours, Greater Noida</title>
+  <meta name="description" content="Sidh Health Care Clinic & Medical Store — Dr. Yogesh. Open 24 hours, 7 days. Panchi Vihar, Pink City, Devla, Greater Noida. Call +91 98765 15646." />
+  <meta property="og:title" content="Sidh Health Care Clinic — Open 24 Hours" />
+  <meta property="og:description" content="Always here when you need us. Dr. Yogesh. Greater Noida." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+/* ══════════════════════════════════════════
+   SIDH HEALTH CARE CLINIC & MEDICAL STORE
+   Bold 24/7 Emergency-Ready Aesthetic
+   Midnight Blue · Electric Cyan · White · Red
+   Fonts: Syne (display) + Outfit (body) + DM Mono (accents)
+   ══════════════════════════════════════════ */
+
+:root {
+  --midnight: #060d1f;
+  --dark:     #0a1628;
+  --navy:     #0d1f3c;
+  --cyan:     #00c2e0;
+  --cyan-l:   #40d8f0;
+  --cyan-d:   #0096b0;
+  --cyan-xl:  #e0f8fc;
+  --red:      #e63946;
+  --red-l:    #ff6b74;
+  --white:    #ffffff;
+  --off:      #f0f6f8;
+  --steel:    #8a9bb0;
+  --border:   rgba(0,194,224,.15);
+  --ease:     cubic-bezier(.23,1,.32,1);
+}
+
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  background: var(--midnight);
+  color: var(--white);
+  font-family: 'Outfit', sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+a  { color:inherit; text-decoration:none; }
+ul { list-style:none; }
+
+::selection { background:var(--cyan); color:var(--midnight); }
+::-webkit-scrollbar { width:4px; }
+::-webkit-scrollbar-thumb { background:var(--cyan-d); border-radius:4px; }
+
+/* Grid texture overlay */
+body::before {
+  content:''; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background-image:
+    linear-gradient(rgba(0,194,224,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,194,224,.03) 1px, transparent 1px);
+  background-size:44px 44px;
+}
+
+/* Grain texture */
+body::after {
+  content:''; position:fixed; inset:0; z-index:9999;
+  pointer-events:none; opacity:.025;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ══ KEYFRAMES ══ */
+@keyframes fadeUp    { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn    { from{opacity:0} to{opacity:1} }
+@keyframes ticker    { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+@keyframes pulse24   { 0%,100%{box-shadow:0 0 0 0 rgba(0,194,224,.4),0 0 0 0 rgba(0,194,224,.2)} 50%{box-shadow:0 0 0 10px rgba(0,194,224,.1),0 0 0 20px rgba(0,194,224,0)} }
+@keyframes waPulse   { 0%,100%{box-shadow:0 6px 24px rgba(37,211,102,.3),0 0 0 0 rgba(37,211,102,.2)} 60%{box-shadow:0 6px 24px rgba(37,211,102,.3),0 0 0 14px rgba(37,211,102,0)} }
+@keyframes redPulse  { 0%,100%{box-shadow:0 6px 24px rgba(230,57,70,.35),0 0 0 0 rgba(230,57,70,.25)} 60%{box-shadow:0 6px 24px rgba(230,57,70,.35),0 0 0 14px rgba(230,57,70,0)} }
+@keyframes scanLine  { 0%{transform:translateY(-100%)} 100%{transform:translateY(800%)} }
+@keyframes blink     { 0%,100%{opacity:1} 50%{opacity:0} }
+@keyframes rotateRing{ to{transform:rotate(360deg)} }
+@keyframes cyanGlow  { 0%,100%{text-shadow:0 0 20px rgba(0,194,224,.4)} 50%{text-shadow:0 0 40px rgba(0,194,224,.8),0 0 80px rgba(0,194,224,.3)} }
+@keyframes floatY    { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+@keyframes countUp   { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+@keyframes dash      { to{stroke-dashoffset:0} }
+
+.reveal { animation:fadeUp .85s var(--ease) both; }
+
+/* ══ NAV ══ */
+.nav {
+  position:fixed; top:0; left:0; right:0; z-index:1000;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:1.2rem 5vw;
+  transition:background .4s, padding .4s, border-color .4s;
+  border-bottom:1px solid transparent;
+}
+.nav.stuck {
+  background:rgba(6,13,31,.96);
+  backdrop-filter:blur(20px);
+  padding:.8rem 5vw;
+  border-bottom-color:var(--border);
+}
+.nav-logo {
+  display:flex; align-items:center; gap:.75rem; cursor:pointer;
+}
+.logo-cross {
+  width:36px; height:36px; position:relative; flex-shrink:0;
+}
+.logo-cross svg { width:100%; height:100%; }
+.nav-logo-text  { line-height:1.05; }
+.nav-logo-name  { font-family:'Syne',sans-serif; font-size:.95rem; font-weight:800; color:var(--white); letter-spacing:.04em; }
+.nav-logo-sub   { font-family:'DM Mono',monospace; font-size:.55rem; color:var(--cyan); letter-spacing:.14em; text-transform:uppercase; margin-top:.1rem; }
+
+.nav-links { display:flex; gap:1.8rem; align-items:center; }
+.nav-links a { font-family:'Outfit',sans-serif; font-size:.82rem; font-weight:500; color:var(--steel); transition:color .2s; letter-spacing:.04em; }
+.nav-links a:hover { color:var(--cyan); }
+.nav-cta {
+  background:var(--red) !important; color:#fff !important;
+  padding:.44rem 1.1rem; border-radius:6px;
+  font-size:.78rem !important; font-weight:600 !important;
+  animation:redPulse 2.5s ease-in-out infinite;
+  transition:filter .2s !important;
+}
+.nav-cta:hover { filter:brightness(1.15) !important; animation:none !important; }
+
+.ham { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:4px; }
+.ham span { display:block; width:22px; height:1.5px; background:var(--cyan); border-radius:2px; transition:transform .3s,opacity .3s; }
+.ham.open span:nth-child(1) { transform:translateY(6.5px) rotate(45deg); }
+.ham.open span:nth-child(2) { opacity:0; }
+.ham.open span:nth-child(3) { transform:translateY(-6.5px) rotate(-45deg); }
+
+.mob-menu {
+  position:fixed; inset:0; z-index:999;
+  background:var(--dark);
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; pointer-events:none; transition:opacity .35s;
+}
+.mob-menu.open { opacity:1; pointer-events:all; }
+.mob-menu ul   { text-align:center; }
+.mob-menu li   { margin:1rem 0; }
+.mob-menu a    { font-family:'Syne',sans-serif; font-size:2.5rem; font-weight:700; color:var(--white); transition:color .2s; }
+.mob-menu a:hover { color:var(--cyan); }
+
+/* ══ BUTTONS ══ */
+.btn {
+  display:inline-flex; align-items:center; gap:.55rem;
+  padding:.82rem 1.7rem; border:none; cursor:pointer;
+  font-family:'Outfit',sans-serif; font-weight:600;
+  font-size:.88rem; letter-spacing:.04em;
+  border-radius:8px; white-space:nowrap;
+  transition:transform .3s var(--ease), box-shadow .3s, filter .3s;
+}
+.btn:hover { transform:translateY(-2px); }
+.btn-ico       { width:17px; height:17px; fill:#fff; flex-shrink:0; }
+.btn-ico--cyan { fill:var(--cyan); }
+.btn-ico--dark { fill:var(--midnight); }
+
+.btn-wa   { background:linear-gradient(135deg,#25D366,#128C7E); color:#fff; box-shadow:0 6px 20px rgba(37,211,102,.25); animation:waPulse 2.8s ease-in-out infinite; }
+.btn-wa:hover { animation:none; filter:brightness(1.08); }
+.btn-red  { background:linear-gradient(135deg,var(--red),#b02030); color:#fff; box-shadow:0 6px 20px rgba(230,57,70,.3); animation:redPulse 2.5s ease-in-out infinite; }
+.btn-red:hover { animation:none; filter:brightness(1.1); }
+.btn-cyan { background:linear-gradient(135deg,var(--cyan),var(--cyan-d)); color:var(--midnight); font-weight:700; box-shadow:0 6px 20px rgba(0,194,224,.28); }
+.btn-cyan:hover { filter:brightness(1.1); box-shadow:0 14px 36px rgba(0,194,224,.4); }
+.btn-outline-cyan { background:transparent; border:1.5px solid var(--cyan); color:var(--cyan); }
+.btn-outline-cyan:hover { background:rgba(0,194,224,.08); }
+.btn-outline-white { background:transparent; border:1.5px solid rgba(255,255,255,.25); color:#fff; }
+.btn-outline-white:hover { background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.5); }
+.btn-fab { padding:.7rem 1.3rem; font-size:.82rem; border-radius:100px; }
+
+/* ══ HERO ══ */
+.hero {
+  position:relative; min-height:100vh; overflow:hidden;
+  display:flex; align-items:center;
+  padding:8rem 5vw 6rem; z-index:1;
+}
+
+/* Scan line effect */
+.hero-scan {
+  position:absolute; left:0; right:0; height:2px;
+  background:linear-gradient(90deg,transparent,rgba(0,194,224,.3),transparent);
+  animation:scanLine 6s linear infinite;
+  pointer-events:none; z-index:2;
+}
+
+/* Radial glow */
+.hero-glow {
+  position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+  width:80vw; height:80vw; max-width:900px; max-height:900px;
+  background:radial-gradient(circle, rgba(0,194,224,.06) 0%, transparent 60%);
+  pointer-events:none; z-index:0;
+}
+
+.hero-inner {
+  max-width:1440px; margin:0 auto; width:100%;
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:4rem; align-items:center; position:relative; z-index:1;
+}
+
+/* 24 Hours badge */
+.badge-24 {
+  display:inline-flex; align-items:center; gap:.6rem;
+  background:rgba(230,57,70,.12); border:1px solid rgba(230,57,70,.35);
+  color:var(--red-l); font-family:'DM Mono',monospace;
+  font-size:.68rem; font-weight:500; letter-spacing:.12em; text-transform:uppercase;
+  padding:.38rem 1rem; border-radius:6px; margin-bottom:1.8rem;
+  animation:fadeUp .7s .05s both;
+}
+.badge-24 .dot {
+  width:7px; height:7px; border-radius:50%; background:var(--red-l);
+  animation:blink 1.2s ease-in-out infinite; flex-shrink:0;
+}
+
+.hero-title {
+  font-family:'Syne',sans-serif; font-weight:800;
+  font-size:clamp(2.8rem,6.5vw,7rem);
+  line-height:.9; letter-spacing:-.01em;
+  color:var(--white); margin-bottom:.6rem;
+  animation:fadeUp .9s .15s both;
+}
+.hero-title .cyan { color:var(--cyan); animation:cyanGlow 3s ease-in-out infinite; }
+.hero-title .small { font-size:.52em; display:block; font-weight:600; color:var(--steel); letter-spacing:.06em; margin-top:.3rem; }
+
+.hero-sub {
+  font-family:'DM Mono',monospace; font-style:italic;
+  font-size:clamp(.82rem,1.2vw,1rem); color:var(--cyan);
+  margin-bottom:1.4rem; letter-spacing:.04em;
+  animation:fadeUp .9s .25s both;
+}
+.hero-desc {
+  font-size:.92rem; color:var(--steel); max-width:430px;
+  line-height:1.95; margin-bottom:2.4rem;
+  animation:fadeUp .9s .35s both;
+}
+.hero-btns { display:flex; gap:.85rem; flex-wrap:wrap; animation:fadeUp .9s .5s both; }
+
+/* Doctor chip */
+.doc-chip {
+  display:inline-flex; align-items:center; gap:.7rem;
+  background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1);
+  padding:.55rem 1rem .55rem .55rem; border-radius:100px; margin-top:1.8rem;
+  animation:fadeUp .9s .65s both;
+}
+.doc-avatar {
+  width:34px; height:34px; border-radius:50%;
+  background:linear-gradient(135deg,var(--cyan),var(--cyan-d));
+  display:flex; align-items:center; justify-content:center;
+  font-size:.95rem; flex-shrink:0;
+}
+.doc-chip-text { line-height:1.2; }
+.doc-chip-name { font-family:'Syne',sans-serif; font-size:.8rem; font-weight:700; color:#fff; }
+.doc-chip-role { font-family:'DM Mono',monospace; font-size:.6rem; color:var(--steel); letter-spacing:.06em; }
+
+/* ══ HERO RIGHT — 24hr Clock SVG ══ */
+.hero-right { display:flex; align-items:center; justify-content:center; animation:fadeIn 1.1s .4s both; }
+.hero-svg   { width:min(480px,46vw); }
+
+/* ══ URGENT STRIP ══ */
+.urgent-strip {
+  position:relative; z-index:1;
+  background:var(--red); padding:1rem 5vw;
+  display:flex; align-items:center; justify-content:center; gap:1.5rem;
+  flex-wrap:wrap;
+}
+.urgent-strip p {
+  font-family:'Syne',sans-serif; font-size:.82rem; font-weight:700;
+  letter-spacing:.06em; text-transform:uppercase; color:#fff;
+  display:flex; align-items:center; gap:.55rem;
+}
+.urgent-strip a {
+  font-family:'DM Mono',monospace; font-size:.88rem; font-weight:500;
+  color:#fff; border-bottom:1px solid rgba(255,255,255,.5);
+  padding-bottom:.1rem; transition:border-color .2s;
+}
+.urgent-strip a:hover { border-color:#fff; }
+
+/* ══ TICKER ══ */
+.ticker-wrap {
+  overflow:hidden; background:var(--navy);
+  border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+  padding:.7rem 0; position:relative; z-index:1;
+}
+.ticker-track { display:flex; width:max-content; animation:ticker 32s linear infinite; }
+.ticker-wrap:hover .ticker-track { animation-play-state:paused; }
+.ticker-track span {
+  font-family:'DM Mono',monospace; font-size:.72rem; font-weight:400;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:rgba(255,255,255,.4); white-space:nowrap; padding:0 1.2rem;
+}
+.ticker-track .sep { color:var(--cyan); opacity:.7; font-style:normal; }
+
+/* ══ SECTION SHARED ══ */
+.sec-tag {
+  display:inline-flex; align-items:center; gap:.5rem;
+  font-family:'DM Mono',monospace; font-size:.62rem; font-weight:500;
+  letter-spacing:.14em; text-transform:uppercase;
+  color:var(--cyan); margin-bottom:.5rem;
+}
+.sec-tag::before { content:''; display:inline-block; width:16px; height:1.5px; background:var(--cyan); border-radius:2px; }
+.sec-title {
+  font-family:'Syne',sans-serif; font-weight:800;
+  font-size:clamp(1.8rem,4vw,4rem); letter-spacing:-.01em; line-height:.95;
+  color:var(--white); margin-bottom:.7rem;
+}
+.sec-title span { color:var(--cyan); }
+.sec-sub { color:var(--steel); max-width:500px; margin-bottom:3rem; line-height:1.9; font-size:.9rem; }
+
+/* ══ SERVICES ══ */
+.services-sec { padding:8rem 5vw 6rem; max-width:1440px; margin:0 auto; position:relative; z-index:1; }
+.services-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(248px,1fr)); gap:1.2rem; }
+
+.scard {
+  background:var(--navy); border:1px solid var(--border);
+  border-radius:14px; padding:1.8rem 1.6rem;
+  position:relative; overflow:hidden;
+  transition:transform .4s var(--ease), border-color .3s, box-shadow .4s;
+}
+.scard::before {
+  content:''; position:absolute; top:0; left:0; bottom:0; width:3px;
+  background:linear-gradient(to bottom,var(--cyan),transparent);
+  transform:scaleY(0); transition:transform .35s var(--ease);
+}
+.scard:hover { transform:translateY(-6px) translateX(3px); border-color:rgba(0,194,224,.35); box-shadow:0 16px 40px rgba(0,0,0,.4), 0 0 0 1px rgba(0,194,224,.1); }
+.scard:hover::before { transform:scaleY(1); }
+.scard-icon {
+  width:46px; height:46px; border-radius:10px;
+  background:rgba(0,194,224,.08); border:1px solid rgba(0,194,224,.15);
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.4rem; margin-bottom:1.1rem;
+  transition:background .3s;
+}
+.scard:hover .scard-icon { background:rgba(0,194,224,.14); }
+.scard-name { font-family:'Syne',sans-serif; font-size:1rem; font-weight:700; color:var(--white); margin-bottom:.4rem; letter-spacing:.01em; }
+.scard-desc { font-size:.84rem; color:var(--steel); line-height:1.8; }
+
+/* ══ STATS BAND ══ */
+.stats-band {
+  background:var(--navy); border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+  padding:3rem 5vw; position:relative; z-index:1;
+}
+.stats-inner {
+  max-width:1440px; margin:0 auto;
+  display:flex; justify-content:space-around; flex-wrap:wrap; gap:2rem; align-items:center;
+}
+.stat-item { text-align:center; }
+.stat-n { font-family:'Syne',sans-serif; font-size:3rem; font-weight:800; color:var(--cyan); line-height:1; letter-spacing:-.02em; }
+.stat-l { font-family:'DM Mono',monospace; font-size:.6rem; letter-spacing:.12em; text-transform:uppercase; color:var(--steel); margin-top:.3rem; }
+.stat-div { width:1px; height:48px; background:var(--border); }
+
+/* ══ ABOUT / DOCTOR ══ */
+.about-sec {
+  padding:8rem 5vw; position:relative; z-index:1; overflow:hidden;
+}
+/* Diagonal stripe decoration */
+.about-sec::before {
+  content:''; position:absolute; top:0; right:-5vw;
+  width:45vw; height:100%; pointer-events:none;
+  background:linear-gradient(135deg, transparent 0%, rgba(0,194,224,.025) 50%, transparent 100%);
+  transform:skewX(-8deg);
+}
+.about-inner {
+  max-width:1440px; margin:0 auto;
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:6rem; align-items:center;
+}
+
+/* Doctor card */
+.doc-card {
+  background:var(--navy); border:1px solid var(--border);
+  border-radius:20px; overflow:hidden; position:relative;
+}
+.doc-card-top {
+  background:linear-gradient(135deg,var(--dark),rgba(0,194,224,.08));
+  padding:3rem 2rem; text-align:center; position:relative;
+  border-bottom:1px solid var(--border);
+}
+.doc-avatar-large {
+  width:110px; height:110px; border-radius:50%; margin:0 auto 1.2rem;
+  background:linear-gradient(135deg,var(--cyan),var(--cyan-d));
+  display:flex; align-items:center; justify-content:center;
+  font-size:2.8rem;
+  box-shadow:0 0 0 4px rgba(0,194,224,.15), 0 0 0 8px rgba(0,194,224,.06);
+  animation:pulse24 3s ease-in-out infinite;
+}
+.doc-name    { font-family:'Syne',sans-serif; font-size:1.6rem; font-weight:800; color:var(--white); letter-spacing:.02em; margin-bottom:.3rem; }
+.doc-title   { font-family:'DM Mono',monospace; font-size:.68rem; color:var(--cyan); letter-spacing:.1em; text-transform:uppercase; margin-bottom:.8rem; }
+.doc-available {
+  display:inline-flex; align-items:center; gap:.5rem;
+  background:rgba(0,194,224,.08); border:1px solid rgba(0,194,224,.25);
+  color:var(--cyan); font-family:'DM Mono',monospace;
+  font-size:.62rem; letter-spacing:.1em; text-transform:uppercase;
+  padding:.3rem .85rem; border-radius:100px;
+}
+.avail-dot { width:6px; height:6px; border-radius:50%; background:var(--cyan); animation:blink 1.5s infinite; }
+.doc-card-body { padding:1.6rem 2rem; display:flex; flex-direction:column; gap:.9rem; }
+.doc-row  {
+  display:flex; align-items:flex-start; gap:.9rem;
+  padding:.8rem 1rem; border-radius:10px;
+  background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.05);
+}
+.doc-row-ico { font-size:1rem; flex-shrink:0; margin-top:.1rem; }
+.doc-row-key { font-family:'DM Mono',monospace; font-size:.58rem; letter-spacing:.1em; text-transform:uppercase; color:var(--cyan); margin-bottom:.15rem; opacity:.8; }
+.doc-row-val { font-size:.84rem; color:rgba(255,255,255,.72); line-height:1.55; }
+
+/* About text side */
+.about-text-side .sec-tag { display:flex; }
+.about-title {
+  font-family:'Syne',sans-serif; font-weight:800;
+  font-size:clamp(2rem,4.5vw,4.5rem); line-height:.92;
+  color:var(--white); margin-bottom:1.4rem; letter-spacing:-.01em;
+}
+.about-title span { color:var(--cyan); }
+.about-body { color:var(--steel); line-height:2; font-size:.9rem; margin-bottom:1.5rem; }
+
+/* Info pills */
+.info-pills { display:flex; flex-wrap:wrap; gap:.6rem; margin-bottom:2.4rem; }
+.pill {
+  font-family:'DM Mono',monospace; font-size:.62rem; font-weight:500;
+  letter-spacing:.08em; text-transform:uppercase;
+  padding:.3rem .9rem; border-radius:6px;
+  border:1px solid var(--border); color:var(--cyan);
+  background:rgba(0,194,224,.06);
+}
+.pill-red { border-color:rgba(230,57,70,.35); color:var(--red-l); background:rgba(230,57,70,.06); }
+
+.about-btns { display:flex; gap:.85rem; flex-wrap:wrap; }
+
+/* ══ MAP / LOCATION ══ */
+.location-sec {
+  padding:6rem 5vw; background:var(--dark);
+  border-top:1px solid var(--border); border-bottom:1px solid var(--border);
+  position:relative; z-index:1;
+}
+.loc-inner { max-width:1440px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; }
+.loc-map-box {
+  background:var(--navy); border:1px solid var(--border); border-radius:16px;
+  overflow:hidden; position:relative;
+}
+.loc-map-inner {
+  height:280px; position:relative;
+  background:linear-gradient(145deg,var(--dark),rgba(0,194,224,.04));
+  display:flex; align-items:center; justify-content:center;
+}
+/* Map grid lines */
+.loc-map-inner::before {
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background-image:
+    linear-gradient(rgba(0,194,224,.06) 1px, transparent 1px),
+    linear-gradient(90deg,rgba(0,194,224,.06) 1px, transparent 1px);
+  background-size:32px 32px;
+}
+.loc-pin { text-align:center; position:relative; z-index:1; }
+.loc-pin-icon { font-size:3rem; display:block; animation:floatY 3s ease-in-out infinite; }
+.loc-pin-ring {
+  width:80px; height:80px; border-radius:50%; margin:-.5rem auto 0;
+  border:1.5px solid rgba(0,194,224,.25);
+  animation:pulse24 2.5s ease-in-out infinite;
+}
+.loc-footer { padding:1.2rem 1.5rem; border-top:1px solid var(--border); display:flex; gap:.8rem; align-items:center; justify-content:space-between; flex-wrap:wrap; }
+.loc-addr-mini { font-size:.78rem; color:var(--steel); line-height:1.5; }
+.loc-addr-mini strong { color:#fff; font-weight:600; display:block; font-size:.82rem; margin-bottom:.2rem; }
+
+.loc-info { display:flex; flex-direction:column; gap:.9rem; }
+.loc-item {
+  display:flex; align-items:flex-start; gap:.9rem;
+  padding:1rem 1.2rem; border-radius:12px;
+  background:var(--navy); border:1px solid var(--border);
+  transition:border-color .2s;
+}
+.loc-item:hover { border-color:rgba(0,194,224,.3); }
+.loc-ico { font-size:1rem; flex-shrink:0; margin-top:.05rem; }
+.loc-key { font-family:'DM Mono',monospace; font-size:.58rem; letter-spacing:.12em; text-transform:uppercase; color:var(--cyan); margin-bottom:.2rem; opacity:.8; }
+.loc-val { font-size:.84rem; color:rgba(255,255,255,.7); line-height:1.55; }
+.open-badge {
+  display:inline-flex; align-items:center; gap:.4rem;
+  background:rgba(0,194,224,.1); border:1px solid rgba(0,194,224,.25);
+  color:var(--cyan); font-family:'DM Mono',monospace;
+  font-size:.6rem; letter-spacing:.08em; text-transform:uppercase;
+  padding:.22rem .75rem; border-radius:4px;
+}
+.open-badge .dot { width:5px; height:5px; border-radius:50%; background:var(--cyan); animation:blink 1.5s infinite; }
+
+/* ══ CTA ══ */
+.cta-sec {
+  padding:8rem 5vw; text-align:center; position:relative; z-index:1; overflow:hidden;
+}
+.cta-sec::before {
+  content:''; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+  width:600px; height:600px;
+  background:radial-gradient(circle,rgba(0,194,224,.06) 0%,transparent 65%);
+  pointer-events:none;
+}
+.cta-inner { position:relative; z-index:1; max-width:700px; margin:0 auto; }
+.cta-mono  { font-family:'DM Mono',monospace; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:var(--cyan); margin-bottom:1rem; display:block; }
+.cta-title {
+  font-family:'Syne',sans-serif; font-weight:800;
+  font-size:clamp(2.5rem,6.5vw,7rem); line-height:.88; letter-spacing:-.02em;
+  color:var(--white); margin-bottom:.8rem;
+}
+.cta-title span { color:var(--cyan); }
+.cta-sub   { color:var(--steel); margin-bottom:3rem; font-size:.95rem; line-height:1.9; }
+.cta-btns  { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
+.cta-note  {
+  display:inline-flex; align-items:center; gap:.6rem;
+  margin-top:2rem; font-family:'DM Mono',monospace;
+  font-size:.62rem; color:var(--steel); letter-spacing:.08em;
+  background:rgba(255,255,255,.03); border:1px solid var(--border);
+  padding:.5rem 1.1rem; border-radius:6px;
+}
+.cta-note .dot { width:6px; height:6px; border-radius:50%; background:var(--cyan); animation:blink 1.5s infinite; }
+
+/* ══ FOOTER ══ */
+.footer { background:var(--dark); padding:4rem 5vw 2rem; border-top:1px solid var(--border); position:relative; z-index:1; }
+.foot-inner { max-width:1440px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:3rem; padding-bottom:3rem; border-bottom:1px solid var(--border); margin-bottom:1.5rem; }
+.foot-brand {}
+.foot-logo-row { display:flex; align-items:center; gap:.65rem; margin-bottom:.6rem; }
+.foot-cross { width:32px; height:32px; }
+.foot-cross svg { width:100%; height:100%; }
+.foot-name { font-family:'Syne',sans-serif; font-size:1rem; font-weight:800; color:var(--white); letter-spacing:.02em; }
+.foot-tag  { font-family:'DM Mono',monospace; font-size:.72rem; color:var(--steel); max-width:220px; line-height:1.8; letter-spacing:.04em; }
+.foot-cols { display:flex; gap:3.5rem; flex-wrap:wrap; }
+.foot-col  { display:flex; flex-direction:column; gap:.5rem; }
+.foot-col h4 { font-family:'DM Mono',monospace; font-size:.58rem; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:rgba(255,255,255,.2); margin-bottom:.5rem; }
+.foot-col a,
+.foot-col p  { font-size:.84rem; color:var(--steel); transition:color .2s; line-height:1.65; }
+.foot-col a:hover { color:var(--cyan); }
+.foot-24 { color:var(--cyan) !important; font-weight:600; font-family:'DM Mono',monospace !important; font-size:.78rem !important; }
+.foot-bottom {
+  max-width:1440px; margin:0 auto;
+  display:flex; justify-content:space-between;
+  font-family:'DM Mono',monospace; font-size:.62rem; color:rgba(255,255,255,.18);
+  flex-wrap:wrap; gap:.5rem; letter-spacing:.04em;
+}
+
+/* ══ FAB ══ */
+.fab {
+  display:none; position:fixed; bottom:1.4rem; left:50%; transform:translateX(-50%);
+  z-index:997; gap:.7rem; padding:.55rem .8rem;
+  background:rgba(6,13,31,.96); backdrop-filter:blur(20px);
+  border-radius:100px; box-shadow:0 8px 32px rgba(0,0,0,.5);
+  border:1px solid var(--border);
+}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:1000px) {
+  .hero-inner  { grid-template-columns:1fr; text-align:center; }
+  .hero-desc   { margin:0 auto 2.4rem; }
+  .hero-btns   { justify-content:center; }
+  .doc-chip    { margin:1.8rem auto 0; }
+  .hero-right  { display:none; }
+  .about-inner { grid-template-columns:1fr; gap:3.5rem; }
+  .loc-inner   { grid-template-columns:1fr; }
+}
+@media(max-width:768px) {
+  .nav-links { display:none; }
+  .ham       { display:flex; }
+  .fab       { display:flex; }
+  .cta-sec   { padding-bottom:7rem; }
+  .stats-inner { gap:1.5rem; }
+  .stat-div  { display:none; }
+}
+@media(max-width:600px) {
+  .foot-inner  { flex-direction:column; }
+  .foot-cols   { flex-direction:column; gap:1.5rem; }
+  .foot-bottom { flex-direction:column; text-align:center; }
+}
+@media(max-width:480px) {
+  .hero-btns { flex-direction:column; align-items:stretch; }
+  .btn       { justify-content:center; }
+  .cta-btns  { flex-direction:column; align-items:stretch; max-width:270px; margin:0 auto; }
+  .about-btns { flex-direction:column; align-items:stretch; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav" id="nav">
+  <div class="nav-logo">
+    <div class="logo-cross">
+      <svg viewBox="0 0 36 36" fill="none">
+        <rect x="14" y="2" width="8" height="32" rx="3" fill="#00c2e0" opacity=".9"/>
+        <rect x="2"  y="14" width="32" height="8" rx="3" fill="#00c2e0" opacity=".9"/>
+        <circle cx="18" cy="18" r="5" fill="#060d1f"/>
+        <circle cx="18" cy="18" r="3" fill="#00c2e0" opacity=".6"/>
+      </svg>
+    </div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">Sidh Health Care</span>
+      <span class="nav-logo-sub">Clinic & Medical Store</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">Doctor</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="tel:+919876515646" class="nav-cta">📞 Emergency</a></li>
+  </ul>
+  <button class="ham" id="ham" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mob-menu" id="mob-menu">
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">Doctor</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="tel:+919876515646">Call Now</a></li>
+  </ul>
+</div>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="hero">
+  <div class="hero-scan"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="badge-24"><span class="dot"></span> Open 24 Hours · 7 Days a Week</div>
+      <h1 class="hero-title">
+        SIDH<br/>
+        <span class="cyan">HEALTH</span><br/>
+        CARE
+        <span class="small">Clinic & Medical Store · Greater Noida</span>
+      </h1>
+      <p class="hero-sub">// Always here when you need us most.</p>
+      <p class="hero-desc">A trusted 24-hour clinic and medical store serving Panchi Vihar, Pink City, Devla and nearby areas. Immediate consultations, medicines always in stock — day or night.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/919876515646?text=Hello%20Doctor%2C%20I%20need%20medical%20assistance%20at%20Sidh%20Health%20Care%20Clinic." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg class="btn-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <a href="tel:+919876515646" class="btn btn-red">
+          <svg class="btn-ico" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now · 24 / 7
+        </a>
+        <a href="#services" class="btn btn-outline-cyan">Our Services ↓</a>
+      </div>
+      <div class="doc-chip">
+        <div class="doc-avatar">🩺</div>
+        <div class="doc-chip-text">
+          <div class="doc-chip-name">Dr. Yogesh</div>
+          <div class="doc-chip-role">Resident Physician · Available 24 hrs</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero SVG — 24hr clock / medical cross -->
+    <div class="hero-right">
+      <svg class="hero-svg" viewBox="0 0 500 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="hg1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#00c2e0" stop-opacity=".12"/><stop offset="100%" stop-color="#00c2e0" stop-opacity="0"/></radialGradient>
+          <radialGradient id="hg2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#e63946" stop-opacity=".08"/><stop offset="100%" stop-color="#e63946" stop-opacity="0"/></radialGradient>
+          <filter id="cglow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <filter id="sglow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+
+        <!-- Background circles -->
+        <ellipse cx="250" cy="258" rx="230" ry="222" fill="url(#hg1)"/>
+        <ellipse cx="280" cy="290" rx="170" ry="160" fill="url(#hg2)"/>
+
+        <!-- Rotating outer ring with tick marks -->
+        <g style="animation:rotateRing 60s linear infinite;transform-origin:250px 258px">
+          <circle cx="250" cy="258" r="218" stroke="#00c2e0" stroke-width=".8" stroke-dasharray="3 17" opacity=".2"/>
+          <!-- 24 tick marks -->
+          <g stroke="#00c2e0" stroke-width="1.5" opacity=".3">
+            <line x1="250" y1="42"  x2="250" y2="54"/>
+            <line x1="250" y1="462" x2="250" y2="474"/>
+            <line x1="34"  y1="258" x2="46"  y2="258"/>
+            <line x1="454" y1="258" x2="466" y2="258"/>
+          </g>
+          <g stroke="#00c2e0" stroke-width="1" opacity=".18">
+            <line x1="359" y1="55"  x2="353" y2="65"/>  <line x1="446" y1="148" x2="436" y2="153"/>
+            <line x1="462" y1="370" x2="452" y2="364"/> <line x1="360" y1="460" x2="355" y2="450"/>
+            <line x1="140" y1="460" x2="145" y2="450"/> <line x1="38"  y1="368" x2="48"  y2="363"/>
+            <line x1="54"  y1="148" x2="64"  y2="153"/> <line x1="141" y1="55"  x2="147" y2="65"/>
+          </g>
+        </g>
+
+        <!-- Middle ring -->
+        <circle cx="250" cy="258" r="180" stroke="#00c2e0" stroke-width="1" stroke-dasharray="8 14" opacity=".12" style="animation:rotateRing 45s linear infinite reverse;transform-origin:250px 258px"/>
+
+        <!-- Main clock face -->
+        <circle cx="250" cy="258" r="155" fill="#0a1628" stroke="#00c2e0" stroke-width="1.5" opacity=".9"/>
+        <circle cx="250" cy="258" r="148" fill="#060d1f" stroke="rgba(0,194,224,.1)" stroke-width="1"/>
+
+        <!-- Grid pattern inside clock -->
+        <clipPath id="clockClip"><circle cx="250" cy="258" r="148"/></clipPath>
+        <g clip-path="url(#clockClip)" opacity=".04" stroke="#00c2e0" stroke-width=".8">
+          <line x1="102" y1="110" x2="398" y2="110"/><line x1="102" y1="142" x2="398" y2="142"/>
+          <line x1="102" y1="174" x2="398" y2="174"/><line x1="102" y1="206" x2="398" y2="206"/>
+          <line x1="102" y1="238" x2="398" y2="238"/><line x1="102" y1="270" x2="398" y2="270"/>
+          <line x1="102" y1="302" x2="398" y2="302"/><line x1="102" y1="334" x2="398" y2="334"/>
+          <line x1="102" y1="366" x2="398" y2="366"/><line x1="102" y1="398" x2="398" y2="398"/>
+          <line x1="110" y1="102" x2="110" y2="418"/><line x1="142" y1="102" x2="142" y2="418"/>
+          <line x1="174" y1="102" x2="174" y2="418"/><line x1="206" y1="102" x2="206" y2="418"/>
+          <line x1="238" y1="102" x2="238" y2="418"/><line x1="270" y1="102" x2="270" y2="418"/>
+          <line x1="302" y1="102" x2="302" y2="418"/><line x1="334" y1="102" x2="334" y2="418"/>
+          <line x1="366" y1="102" x2="366" y2="418"/><line x1="398" y1="102" x2="398" y2="418"/>
+        </g>
+
+        <!-- Medical cross (large, centred) -->
+        <rect x="228" y="178" width="44" height="160" rx="8" fill="#e63946" opacity=".85" filter="url(#cglow)"/>
+        <rect x="170" y="236" width="160" height="44" rx="8" fill="#e63946" opacity=".85" filter="url(#cglow)"/>
+        <!-- Cross inner highlight -->
+        <rect x="236" y="186" width="28" height="144" rx="5" fill="#ff6b74" opacity=".3"/>
+        <rect x="178" y="244" width="144" height="28" rx="5" fill="#ff6b74" opacity=".3"/>
+
+        <!-- "24" text overlay on cross -->
+        <text x="250" y="232" text-anchor="middle" font-family="Syne,sans-serif" font-weight="800" font-size="36" fill="#fff" opacity=".95" letter-spacing="-.02em">24</text>
+        <text x="250" y="284" text-anchor="middle" font-family="Syne,sans-serif" font-weight="800" font-size="20" fill="#fff" opacity=".75" letter-spacing=".1em">HOURS</text>
+
+        <!-- Clock hands -->
+        <!-- Hour hand -->
+        <line x1="250" y1="258" x2="250" y2="155" stroke="#00c2e0" stroke-width="5" stroke-linecap="round" filter="url(#sglow)" style="animation:rotateRing 43200s linear infinite;transform-origin:250px 258px"/>
+        <!-- Minute hand -->
+        <line x1="250" y1="258" x2="320" y2="258" stroke="#00c2e0" stroke-width="3.5" stroke-linecap="round" filter="url(#sglow)" style="animation:rotateRing 3600s linear infinite;transform-origin:250px 258px"/>
+        <!-- Second hand -->
+        <line x1="250" y1="268" x2="250" y2="120" stroke="#e63946" stroke-width="1.5" stroke-linecap="round" style="animation:rotateRing 60s linear infinite;transform-origin:250px 258px"/>
+
+        <!-- Centre dot -->
+        <circle cx="250" cy="258" r="7" fill="#00c2e0" filter="url(#cglow)"/>
+        <circle cx="250" cy="258" r="4" fill="#fff"/>
+
+        <!-- Hour markers -->
+        <g fill="#00c2e0" opacity=".5">
+          <!-- 12 -->  <rect x="247" y="115" width="6" height="14" rx="3"/>
+          <!-- 3  -->  <rect x="378" y="255" width="14" height="6"  rx="3"/>
+          <!-- 6  -->  <rect x="247" y="387" width="6" height="14"  rx="3"/>
+          <!-- 9  -->  <rect x="108" y="255" width="14" height="6"  rx="3"/>
+        </g>
+
+        <!-- Bottom label -->
+        <text x="250" y="450" text-anchor="middle" font-family="Syne,sans-serif" font-size="10" font-weight="700" fill="#00c2e0" opacity=".25" letter-spacing="4">SIDH HEALTH CARE</text>
+        <text x="250" y="466" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#00c2e0" opacity=".18" letter-spacing="4">PANCHI VIHAR · GREATER NOIDA</text>
+
+        <!-- Floating pills decoration -->
+        <g class="float2" style="transform-origin:68px 180px;animation-delay:.4s">
+          <rect x="48" y="166" width="40" height="28" rx="14" fill="#00c2e0" opacity=".12" stroke="#00c2e0" stroke-width=".8" opacity-stroke=".25"/>
+          <circle cx="62" cy="180" r="7" fill="#00c2e0" opacity=".18"/>
+          <circle cx="76" cy="180" r="7" fill="#00c2e0" opacity=".25"/>
+        </g>
+        <g class="float2" style="transform-origin:432px 340px;animation-delay:1.2s">
+          <rect x="412" y="326" width="40" height="28" rx="14" fill="#e63946" opacity=".12" stroke="#e63946" stroke-width=".8"/>
+          <circle cx="426" cy="340" r="7" fill="#e63946" opacity=".18"/>
+          <circle cx="440" cy="340" r="7" fill="#e63946" opacity=".25"/>
+        </g>
+
+        <!-- Stethoscope hint -->
+        <g opacity=".18" stroke="#00c2e0" stroke-width="2.5" fill="none" stroke-linecap="round">
+          <path d="M70 340 Q58 320 62 300 Q66 280 80 275 Q94 270 98 285 Q102 300 92 310"/>
+          <circle cx="74" cy="346" r="8" fill="#00c2e0" opacity=".08"/>
+        </g>
+
+        <!-- Corner brackets -->
+        <g stroke="#00c2e0" stroke-width="1.5" opacity=".14">
+          <path d="M30 68 L30 44 L54 44"/>  <path d="M470 68 L470 44 L446 44"/>
+          <path d="M30 468 L30 492 L54 492"/><path d="M470 468 L470 492 L446 492"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ══ URGENT STRIP ══ -->
+<div class="urgent-strip">
+  <p>🚨 Medical Emergency? Call immediately:</p>
+  <a href="tel:+919876515646">+91 98765 15646</a>
+  <p>·</p>
+  <p>🏥 Medical Store open <strong>24 hours</strong></p>
+  <a href="https://wa.me/919876515646?text=Emergency%20at%20Sidh%20Health%20Care%20Clinic" target="_blank" rel="noopener">WhatsApp Us →</a>
+</div>
+
+<!-- ══ TICKER ══ -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span>General Medicine</span><span class="sep"> // </span>
+    <span>Emergency Care</span><span class="sep"> // </span>
+    <span>Medical Store</span><span class="sep"> // </span>
+    <span>Fever & Infections</span><span class="sep"> // </span>
+    <span>Diabetes</span><span class="sep"> // </span>
+    <span>BP Management</span><span class="sep"> // </span>
+    <span>Injections</span><span class="sep"> // </span>
+    <span>Dressings & First Aid</span><span class="sep"> // </span>
+    <span>Open 24 Hours</span><span class="sep"> // </span>
+    <span>General Medicine</span><span class="sep"> // </span>
+    <span>Emergency Care</span><span class="sep"> // </span>
+    <span>Medical Store</span><span class="sep"> // </span>
+    <span>Fever & Infections</span><span class="sep"> // </span>
+    <span>Diabetes</span><span class="sep"> // </span>
+    <span>BP Management</span><span class="sep"> // </span>
+    <span>Injections</span><span class="sep"> // </span>
+    <span>Dressings & First Aid</span><span class="sep"> // </span>
+    <span>Open 24 Hours</span><span class="sep"> // </span>
+  </div>
+</div>
+
+<!-- ══ SERVICES ══ -->
+<section class="services-sec" id="services">
+  <span class="sec-tag reveal">What We Offer</span>
+  <h2 class="sec-title reveal" style="animation-delay:.1s">Clinical <span>Services</span><br/>& Medical Store</h2>
+  <p class="sec-sub reveal" style="animation-delay:.2s">Full-spectrum healthcare — consultation, treatment and medicines — all under one roof. Available round the clock.</p>
+
+  <div class="services-grid">
+    <div class="scard reveal" style="animation-delay:.05s">
+      <div class="scard-icon">🚨</div>
+      <div class="scard-name">Emergency Care</div>
+      <div class="scard-desc">Immediate attention for medical emergencies at any hour. Do not wait — call us or walk in anytime, day or night.</div>
+    </div>
+    <div class="scard reveal" style="animation-delay:.1s">
+      <div class="scard-icon">🩺</div>
+      <div class="scard-name">General Consultation</div>
+      <div class="scard-desc">Expert consultations with Dr. Yogesh for all general health concerns, ailments and chronic conditions.</div>
+    </div>
+    <div class="scard reveal" style="animation-delay:.15s">
+      <div class="scard-icon">🤒</div>
+      <div class="scard-name">Fever & Infections</div>
+      <div class="scard-desc">Rapid diagnosis and treatment of viral and bacterial infections — dengue, typhoid, malaria, flu and more.</div>
+    </div>
+    <div class="scard reveal" style="animation-delay:.2s">
+      <div class="scard-icon">💉</div>
+      <div class="scard-name">Injections & IV Drip</div>
+      <div class="scard-desc">Administration of injections, IV fluids and drips for dehydration, weakness and acute illness.</div>
+    </div>
+    <div class="scard reveal" style="animation-delay:.25s">
+      <div class="scard-icon">🩸</div>
+      <div class="scard-name">Diabetes & BP Care</div>
+      <div class="scard-desc">Blood sugar and blood pressure monitoring, medication management and ongoing health tracking.</div>
+    </div>
+    <div class="scard reveal" style="animation-delay:.3s">
+      <div class="scard-icon">🩹</div>
+      <div class="scard-name">Dressings & Wound Care</div>
+      <div class="scard-desc">Professional wound cleaning, dressings and minor surgical procedures for cuts, burns and injuries.</div>
+    </div>
+    <div class="scard reveal" style="animation-delay:.35s">
+      <div class="scard-icon">💊</div>
+      <div class="scard-name">Medical Store</div>
+      <div class="scard-desc">Fully stocked pharmacy — prescription and OTC medicines, surgical items, supplements available 24 hours.</div>
+    </div>
+    <div class="scard reveal" style="animation-delay:.4s">
+      <div class="scard-icon">👨‍👩‍👧‍👦</div>
+      <div class="scard-name">Family & Child Health</div>
+      <div class="scard-desc">Healthcare for the entire family — from newborns to elderly — with a caring and personalised approach.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS BAND ══ -->
+<div class="stats-band">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-n">24/7</div>
+      <div class="stat-l">Always Open</div>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item reveal" style="animation-delay:.1s">
+      <div class="stat-n">365</div>
+      <div class="stat-l">Days a Year</div>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item reveal" style="animation-delay:.2s">
+      <div class="stat-n">8+</div>
+      <div class="stat-l">Services</div>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item reveal" style="animation-delay:.3s">
+      <div class="stat-n">0</div>
+      <div class="stat-l">Min Wait Target</div>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item reveal" style="animation-delay:.4s">
+      <div class="stat-n">💊</div>
+      <div class="stat-l">Meds In Stock</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ ABOUT / DOCTOR ══ -->
+<section class="about-sec" id="about">
+  <div class="about-inner">
+
+    <!-- Doctor Card -->
+    <div class="doc-card reveal">
+      <div class="doc-card-top">
+        <div class="doc-avatar-large">🩺</div>
+        <div class="doc-name">Dr. Yogesh</div>
+        <div class="doc-title">Resident Physician</div>
+        <div class="doc-available"><span class="avail-dot"></span> Available Right Now</div>
+      </div>
+      <div class="doc-card-body">
+        <div class="doc-row">
+          <span class="doc-row-ico">📞</span>
+          <div>
+            <div class="doc-row-key">Direct Line</div>
+            <div class="doc-row-val">+91 98765 15646</div>
+          </div>
+        </div>
+        <div class="doc-row">
+          <span class="doc-row-ico">🕐</span>
+          <div>
+            <div class="doc-row-key">Availability</div>
+            <div class="doc-row-val">24 Hours · 7 Days · 365 Days</div>
+          </div>
+        </div>
+        <div class="doc-row">
+          <span class="doc-row-ico">🏥</span>
+          <div>
+            <div class="doc-row-key">Clinic</div>
+            <div class="doc-row-val">Sidh Health Care Clinic & Medical Store</div>
+          </div>
+        </div>
+        <div class="doc-row">
+          <span class="doc-row-ico">📍</span>
+          <div>
+            <div class="doc-row-key">Location</div>
+            <div class="doc-row-val">Gali No. 6, Panchi Vihar, Pink City<br/>Devla, Greater Noida — 201306</div>
+          </div>
+        </div>
+        <a href="https://wa.me/919876515646?text=Hello%20Dr.%20Yogesh%2C%20I%20need%20a%20consultation." target="_blank" rel="noopener" class="btn btn-wa" style="margin-top:.4rem;justify-content:center">
+          <svg class="btn-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Dr. Yogesh
+        </a>
+      </div>
+    </div>
+
+    <!-- About text -->
+    <div class="about-text-side reveal" style="animation-delay:.2s">
+      <span class="sec-tag">About The Clinic</span>
+      <h2 class="about-title">Your neighbour<br/>in <span>health.</span><br/>Always.</h2>
+      <p class="about-body">Sidh Health Care Clinic and Medical Store has been a lifeline for the Panchi Vihar, Pink City and Devla communities in Greater Noida. We believe access to healthcare should never be limited by the clock.</p>
+      <p class="about-body">Under the dedicated care of Dr. Yogesh, our clinic offers immediate consultations, emergency treatments and a fully stocked medical store — 24 hours a day, every single day of the year. No appointments needed.</p>
+      <div class="info-pills">
+        <span class="pill pill-red">🚨 Open 24 Hours</span>
+        <span class="pill">No Appointment Needed</span>
+        <span class="pill">Walk-In Welcome</span>
+        <span class="pill">Medical Store</span>
+        <span class="pill">Panchi Vihar</span>
+        <span class="pill">Pink City, Devla</span>
+        <span class="pill">Greater Noida</span>
+      </div>
+      <div class="about-btns">
+        <a href="tel:+919876515646" class="btn btn-red">
+          <svg class="btn-ico" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now
+        </a>
+        <a href="https://wa.me/919876515646?text=Hello%20Doctor%2C%20I%20need%20assistance%20at%20Sidh%20Health%20Care%20Clinic." target="_blank" rel="noopener" class="btn btn-outline-cyan">
+          <svg class="btn-ico btn-ico--cyan" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ LOCATION ══ -->
+<section class="location-sec" id="location">
+  <div class="loc-inner">
+    <div>
+      <span class="sec-tag reveal">Find Us</span>
+      <h2 class="sec-title reveal" style="animation-delay:.1s;font-size:clamp(1.8rem,3.5vw,3.2rem)">We're always<br/><span>here for you.</span></h2>
+      <div class="loc-info" style="margin-top:1.5rem">
+        <div class="loc-item reveal" style="animation-delay:.15s">
+          <span class="loc-ico">📍</span>
+          <div>
+            <div class="loc-key">Address</div>
+            <div class="loc-val">Gali No. 6, Panchi Vihar, Pink City<br/>Devla, Greater Noida, UP — 201306</div>
+          </div>
+        </div>
+        <div class="loc-item reveal" style="animation-delay:.2s">
+          <span class="loc-ico">📞</span>
+          <div>
+            <div class="loc-key">Phone</div>
+            <div class="loc-val">+91 98765 15646</div>
+          </div>
+        </div>
+        <div class="loc-item reveal" style="animation-delay:.25s">
+          <span class="loc-ico">🕐</span>
+          <div>
+            <div class="loc-key">Hours</div>
+            <div class="loc-val">
+              <span class="open-badge"><span class="dot"></span> Open Now</span> &nbsp;
+              Open 24 Hours · 7 Days a Week · 365 Days
+            </div>
+          </div>
+        </div>
+        <div class="loc-item reveal" style="animation-delay:.3s">
+          <span class="loc-ico">🗺️</span>
+          <div>
+            <div class="loc-key">Areas Served</div>
+            <div class="loc-val">Panchi Vihar · Pink City · Devla · Greater Noida and nearby areas</div>
+          </div>
+        </div>
+        <div class="loc-item reveal" style="animation-delay:.35s">
+          <span class="loc-ico">💊</span>
+          <div>
+            <div class="loc-key">Medical Store</div>
+            <div class="loc-val">Full pharmacy on-site · Prescription & OTC medicines · Available 24 hours</div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem;display:flex;gap:.8rem;flex-wrap:wrap" class="reveal" style="animation-delay:.4s">
+        <a href="https://maps.google.com/?q=Panchi+Vihar+Pink+City+Devla+Greater+Noida" target="_blank" rel="noopener" class="btn btn-cyan" style="font-size:.8rem;padding:.65rem 1.3rem;">
+          Open in Google Maps ↗
+        </a>
+        <a href="tel:+919876515646" class="btn btn-outline-white" style="font-size:.8rem;padding:.65rem 1.3rem;">
+          Call Clinic
+        </a>
+      </div>
+    </div>
+
+    <div class="loc-map-box reveal" style="animation-delay:.2s">
+      <div class="loc-map-inner">
+        <div class="loc-pin">
+          <span class="loc-pin-icon">🏥</span>
+          <div class="loc-pin-ring"></div>
+        </div>
+      </div>
+      <div class="loc-footer">
+        <div class="loc-addr-mini">
+          <strong>Sidh Health Care Clinic</strong>
+          Gali No. 6, Panchi Vihar, Pink City, Devla<br/>
+          Greater Noida — 201306
+        </div>
+        <a href="https://maps.google.com/?q=Panchi+Vihar+Pink+City+Devla+Greater+Noida" target="_blank" rel="noopener" class="btn btn-outline-cyan" style="font-size:.72rem;padding:.5rem 1rem;">
+          Directions ↗
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-sec" id="contact">
+  <div class="cta-inner">
+    <span class="cta-mono reveal">// Available right now</span>
+    <h2 class="cta-title reveal" style="animation-delay:.08s">NEED<br/>A<br/><span>DOCTOR?</span></h2>
+    <p class="cta-sub reveal" style="animation-delay:.18s">Don't wait. Call us or send a WhatsApp — Dr. Yogesh and our team are available 24 hours, every day.</p>
+    <div class="cta-btns reveal" style="animation-delay:.28s">
+      <a href="tel:+919876515646" class="btn btn-red">
+        <svg class="btn-ico" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        Call +91 98765 15646
+      </a>
+      <a href="https://wa.me/919876515646?text=Hello%20Doctor%2C%20I%20need%20assistance%20at%20Sidh%20Health%20Care%20Clinic." target="_blank" rel="noopener" class="btn btn-wa">
+        <svg class="btn-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Us
+      </a>
+    </div>
+    <div class="cta-note reveal" style="animation-delay:.38s">
+      <span class="dot"></span> Open 24 hours · 7 days · 365 days · No appointment needed
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <div class="foot-logo-row">
+        <div class="foot-cross">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect x="12" y="2" width="8" height="28" rx="3" fill="#00c2e0" opacity=".7"/>
+            <rect x="2"  y="12" width="28" height="8" rx="3" fill="#00c2e0" opacity=".7"/>
+          </svg>
+        </div>
+        <span class="foot-name">Sidh Health Care</span>
+      </div>
+      <p class="foot-tag">Clinic & Medical Store · Open 24/7 · Greater Noida</p>
+    </div>
+    <div class="foot-cols">
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <p>+91 98765 15646</p>
+        <a href="https://wa.me/919876515646" target="_blank">WhatsApp</a>
+        <p class="foot-24">Open 24 Hours · 365 Days</p>
+      </div>
+      <div class="foot-col">
+        <h4>Location</h4>
+        <p>Gali No. 6, Panchi Vihar</p>
+        <p>Pink City, Devla</p>
+        <p>Greater Noida — 201306</p>
+      </div>
+      <div class="foot-col">
+        <h4>Doctor</h4>
+        <p>Dr. Yogesh</p>
+        <p>Resident Physician</p>
+        <p>Available 24 Hours</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Sidh Health Care Clinic & Medical Store. All rights reserved.</span>
+    <span>Deployed on Cloudflare Pages ⚡</span>
+  </div>
+</footer>
+
+<!-- ══ MOBILE FAB ══ -->
+<div class="fab" id="fab">
+  <a href="https://wa.me/919876515646?text=Hello%20Doctor%2C%20I%20need%20assistance%20at%20Sidh%20Health%20Care%20Clinic." target="_blank" rel="noopener" class="btn btn-wa btn-fab">
+    <svg class="btn-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+  <a href="tel:+919876515646" class="btn btn-red btn-fab">
+    <svg class="btn-ico" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    Call Now
+  </a>
+</div>
+
+<script>
+'use strict';
+(function(){
+  var nav=document.getElementById('nav');
+  if(!nav)return;
+  var t=false;
+  window.addEventListener('scroll',function(){
+    if(!t){requestAnimationFrame(function(){nav.classList.toggle('stuck',window.scrollY>60);t=false;});t=true;}
+  },{passive:true});
+})();
+(function(){
+  var ham=document.getElementById('ham'),menu=document.getElementById('mob-menu');
+  if(!ham||!menu)return;
+  var open=false;
+  function toggle(s){open=(s!==undefined)?s:!open;ham.classList.toggle('open',open);menu.classList.toggle('open',open);document.body.style.overflow=open?'hidden':'';}
+  ham.addEventListener('click',function(){toggle();});
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){toggle(false);});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&open)toggle(false);});
+})();
+(function(){
+  document.querySelectorAll('a[href^="#"]').forEach(function(l){
+    l.addEventListener('click',function(e){
+      var t=document.getElementById(l.getAttribute('href').slice(1));
+      if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+})();
+(function(){
+  var w=document.querySelector('.ticker-wrap'),tr=document.querySelector('.ticker-track');
+  if(!w||!tr)return;
+  w.addEventListener('mouseenter',function(){tr.style.animationPlayState='paused';});
+  w.addEventListener('mouseleave',function(){tr.style.animationPlayState='running';});
+})();
+</script>
+</body>
+</html>

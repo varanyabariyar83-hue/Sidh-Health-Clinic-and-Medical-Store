@@ -1,0 +1,5 @@
+name               = "sidh-health-care"
+compatibility_date = "2024-01-01"
+# Cloudflare Pages: Framework: None, Build command: empty, Output: empty
+# CLI: wrangler pages deploy . --project-name sidh-health-care
+# Webhook: wrangler pages secret put APPOINTMENT_WEBHOOK_URL
